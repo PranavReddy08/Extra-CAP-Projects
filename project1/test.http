@@ -1,0 +1,5 @@
+###
+GET http://localhost:8080/opu/odata/sap/Z301617_BTP_ODATA_SRV/$metadata
+
+###
+GET https://s4h.dest/sap/opu/odata/sap/Z301617_SALES_SRV/salesHeaderSet?$format=json

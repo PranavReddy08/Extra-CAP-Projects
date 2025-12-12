@@ -1,0 +1,4 @@
+MaterialID,MaterialName,MaterialType,UoM
+M001,Steel Rod,FG,KG
+M002,Copper Wire,FG,MT
+M003,Aluminium Sheet,FG,KG

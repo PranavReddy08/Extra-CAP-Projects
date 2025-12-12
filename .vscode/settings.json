@@ -1,0 +1,10 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "view",
+            "database": "${workspaceFolder:projects}/ScratchPO/db.sqlite"
+        }
+    ]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Sales",
+  "version": "1.0.0",
+  "description": "A simple CAP project.",
+  "dependencies": {
+    "@sap-cloud-sdk/connectivity": "^4",
+    "@sap-cloud-sdk/http-client": "^4.2.0",
+    "@sap-cloud-sdk/resilience": "^4",
+    "@sap/cds": "^9",
+    "axios": "^1.13.2",
+    "express": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2.1.0",
+    "cds-plugin-ui5": "^0.13.0"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "watch-modulename": "cds watch --open modulename/index.html?sap-ui-xx-viewCache=false --livereload false"
+  },
+  "private": true,
+  "cds": {
+    "requires": {
+      "Z301617_BTP_ODATA_SRV": {
+        "kind": "odata-v2",
+        "model": "srv/external/Z301617_BTP_ODATA_SRV",
+          "credentials": {
+            "destination": "s4h",
+            "path": "/sap/opu/odata/sap/Z301617_BTP_ODATA_SRV"
+          
+        },
+        "csrf": true,
+        "csrfInBatch": true
+      },
+      "Z301617_SALES_SRV": {
+        "kind": "odata-v2",
+        "model": "srv/external/Z301617_SALES_SRV",
+          "credentials": {
+            "destination": "s4h",
+            "path": "/sap/opu/odata/sap/Z301617_SALES_SRV"
+          
+        },
+        "csrf": true,
+        "csrfInBatch": true
+      }
+    }
+  },
+  "workspaces": [
+    "app/*"
+  ]
+}

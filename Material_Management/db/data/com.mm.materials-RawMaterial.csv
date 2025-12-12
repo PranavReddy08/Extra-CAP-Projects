@@ -1,0 +1,7 @@
+RawMatID,RawMatName,UoM,QuantityRequired,header_MaterialID
+RM001,Iron Ore,KG,150.000,M001
+RM002,Carbon Powder,KG,25.000,M001
+RM003,Copper Ore,KG,200.000,M002
+RM004,Rubber Coating,KG,10.000,M002
+RM005,Bauxite,KG,300.000,M003
+RM006,Chemical Solvent,LTR,15.000,M003

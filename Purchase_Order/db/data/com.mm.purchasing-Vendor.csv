@@ -1,0 +1,4 @@
+Vendor,ID,VendorName,City,Country,PhoneNumber,Email,createdAt,createdBy,modifiedAt,modifiedBy
+300001,73e4b2a1-3d8c-4a21-9f12-cc12b901a111,ABC Industrial Supplies Pvt Ltd,Bangalore,IN,+91-9880011122,contact@abcindustrial.com,2025-01-01T09:00:00Z,ADMIN,2025-01-05T11:40:00Z,ADMIN
+300015,a92f1db0-8f4a-4a83-9ce4-bbc3ef221222,Global Machinery Pvt Ltd,Chennai,IN,+91-9876543210,sales@globalmachinery.com,2025-01-02T10:15:00Z,ADMIN,2025-01-06T14:20:00Z,ADMIN
+300099,d1c82e44-9209-41ac-a2b1-a8a09ceaa333,Techno Tools & Services,Hyderabad,IN,+91-9393939393,info@technotools.com,2025-01-03T12:45:00Z,ADMIN,2025-01-07T16:10:00Z,ADMIN

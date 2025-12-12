@@ -1,0 +1,14 @@
+ItemID,order_OrderID,productName,quantity,unitPrice,lineTotal
+3001,2001,Wireless Mouse,2,25.00,50.00
+3002,2001,Gaming Keyboard,1,199.99,199.99
+
+3003,2002,USB-C Cable,3,10.50,31.50
+3004,2002,Phone Case,1,12.00,12.00
+3005,2002,Screen Protector,1,9.00,9.00
+
+3006,2003,Bluetooth Speaker,2,75.00,150.00
+3007,2003,Smartwatch,1,250.00,250.00
+3008,2003,Headphones,1,140.00,140.00
+
+3009,2004,Notebook,3,15.00,45.00
+3010,2004,Pencil Pack,2,27.00,54.00
